@@ -1,0 +1,18 @@
+{
+  "player": "thirdparty\\mpv-x86_64-20180429-git-dc16d85\\mpv.exe  --cursor-autohide=0 --osc=no --no-input-default-bindings --hwdec=auto --ontop --fs {filename}",
+  "player_linux": "mpv --fs --ontop {filename}",
+  "http_user_name": "max",
+  "http_user_password": "123",
+  "http_port": "12347",
+  "playlist": "playlist.list",
+  "template_folder": "templates",
+  "training": true,
+  "trainingsplaylist": "training.list",
+  "rating_template": "rating/acr.tpl",
+  "shuffle": true,
+  "questionnaire": true,
+  "gray_video": "videos/gray.mkv",
+  "no_media_playback": false,
+  "break_after": 2,
+  "question": "How well does each caption represent the visual content of the video?"
+}
